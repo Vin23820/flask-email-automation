@@ -2,10 +2,7 @@ from flask import Flask, render_template, request
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
-
 app = Flask(__name__)
-
-
 @app.route("/", methods=["GET", "POST"])
 def home():
     if request.method == "POST":
@@ -35,7 +32,6 @@ def home():
             return f"Error occurred: {str(e)}"
 
     return render_template("index.html")
-
-
 if __name__ == "__main__":
     app.run(debug=True)
+
