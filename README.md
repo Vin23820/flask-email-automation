@@ -36,4 +36,5 @@ Note:
 Enable App Password in Gmail before testing.
 
 ## Author
-Your Name
+M.Vinay
+
